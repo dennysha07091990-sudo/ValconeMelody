@@ -1,1 +1,14 @@
-
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.dennysha07091990_sudo.twa",
+      "sha256_cert_fingerprints": [
+        "2A:EA:4B:5D:83:AE:5F:3E:06:88:C6:BE:AE:B9:C3:9D:34:06:B7:F8:C1:CE:7B:68:FE:6D:B7:C0:EB:99:7F:CC"
+      ]
+    }
+  }
+]
