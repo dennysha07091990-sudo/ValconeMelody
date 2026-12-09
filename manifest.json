@@ -1,10 +1,10 @@
 {
-  "id": "./",
+  "id": "./"
   "name": "Nadaku - Pemutar Musik",
   "short_name": "Nadaku",
   "description": "Pemutar musik dari Audius",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "./"
+  "scope": "./"
   "display": "standalone",
   "orientation": "any",
   "background_color": "#000000",
