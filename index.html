@@ -65,6 +65,16 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-off
 .tr{grid-template-columns:22px 40px 1fr auto 34px;gap:8px}
 }
 </style>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Nadaku">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+
 </head>
 <body>
 <div id=app>
@@ -165,5 +175,15 @@ document.querySelectorAll('[data-i]').forEach(b=>b.innerHTML=ic(b.dataset.i));
 pls.innerHTML=G.map((x,n)=>`<button data-a=gn data-v=${n}><i class="cv sm" style="${gr(n*60+20)}"></i><span>${x[0]}</span></button>`).join('')+'<p class=cr>Musik dari Audius</p>';
 au.volume=.8;render();ui();
 </script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch(err => console.warn("Service worker gagal didaftarkan:", err));
+  });
+}
+</script>
+
 </body>
 </html>
